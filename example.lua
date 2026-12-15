@@ -1,4 +1,5 @@
-local url = "https://raw.githubusercontent.com/Sharpie837/main/Spark.obfuscated.lua"
+local url = "https://raw.githubusercontent.com/Sharpie837/UIV2/main/Spark.obfuscated.lua"
+local Spark = loadstring(game:HttpGet(url))()
 
 local window = Spark:CreateWindow({
     Title = "Spark",
