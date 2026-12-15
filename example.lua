@@ -1,4 +1,4 @@
-local url = "https://raw.githubusercontent.com/OWNER/REPO/main/Spark.lua"
+local url = "https://raw.githubusercontent.com/Sharpie837/main/Spark.obfuscated.lua"
 
 local window = Spark:CreateWindow({
     Title = "Spark",
